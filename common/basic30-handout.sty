@@ -1,0 +1,36 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{basic30-handout}[2026/10/13 Basic 30 lecture handout layout]
+
+% Match the layout used by High-school-handout's handout-core.sty.
+\geometry{left=1.2cm,right=1.2cm,top=2.5cm,bottom=2.5cm}
+\setlength{\headwidth}{\textwidth}
+\setlength{\headheight}{16pt}
+\setCJKfamilyfont{fzkt}[Extension=.otf,AutoFakeBold=2]{FandolKai-Regular}
+\newcommand{\fzkt}{\CJKfamily{fzkt}}
+\newcommand{\CurrentLectureTitle}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\itshape\small\CurrentLectureTitle}
+\fancyhead[R]{\itshape\large by——竹云溪}
+\fancyfoot[R]{\itshape\large\thepage}
+\renewcommand{\headrulewidth}{1.5pt}
+
+\newcommand{\ltwo}{\vspace{2\baselineskip}}
+\newcommand{\lfive}{\vspace{5\baselineskip}}
+
+\newcommand{\LectureTitlePage}[2]{%
+  \renewcommand{\CurrentLectureTitle}{#2}%
+  \phantomsection
+  \addcontentsline{toc}{section}{#2}%
+  \thispagestyle{fancy}%
+  \vspace*{\fill}%
+  \begin{center}
+    {\fzkt\bfseries\Huge
+      #1\par
+      \vspace{0.75em}%
+      #2\par}%
+  \end{center}
+  \vspace*{\fill}%
+  \newpage
+}
