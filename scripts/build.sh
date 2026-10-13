@@ -25,7 +25,7 @@ case "$command" in
     "$0" thousand
     ;;
   basic30)
-    build_document basic30 'handouts/张宇基础30讲(课后习题)' '张宇基础30讲-课后习题.pdf'
+    build_document basic30 'handouts/张宇基础30讲(基础习题精练)' '张宇基础30讲-基础习题精练.pdf'
     ;;
   thousand)
     build_document thousand 'handouts/张宇1000题' '张宇1000题.pdf'
