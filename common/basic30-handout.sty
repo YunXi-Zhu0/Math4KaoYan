@@ -23,10 +23,10 @@
 \newcommand{\ltwo}{\vspace{2\baselineskip}}
 \newcommand{\lfive}{\vspace{5\baselineskip}}
 
-\newcommand{\LectureTitlePage}[2]{%
+\newcommand{\LectureTitlePage}[4]{%
   \renewcommand{\CurrentLectureTitle}{#2}%
   \phantomsection
-  \addcontentsline{toc}{section}{#2}%
+  \addcontentsline{toc}{section}{【#2】 #3「#4题」}%
   \thispagestyle{fancy}%
   \vspace*{\fill}%
   \begin{center}
@@ -34,6 +34,8 @@
       \textcolor{my_deep_purple}{#1}\par
       \vspace{0.75em}%
       \textcolor{my_deep_purple}{#2}\par}%
+    \vspace{0.9em}%
+    {\fzkt\bfseries\Large\textcolor{my_deep_purple}{#3}\par}%
   \end{center}
   \vspace*{\fill}%
   \newpage
