@@ -2,18 +2,22 @@
 \ProvidesPackage{basic30-handout}[2026/10/13 Basic 30 lecture handout layout]
 
 % Match the layout used by High-school-handout's handout-core.sty.
+\RequirePackage{xcolor}
+
 \geometry{left=1.2cm,right=1.2cm,top=2.5cm,bottom=2.5cm}
 \setlength{\headwidth}{\textwidth}
 \setlength{\headheight}{16pt}
+\definecolor{my_deep_purple}{RGB}{115,0,255}
+\definecolor{my_light_green}{RGB}{112,173,110}
 \setCJKfamilyfont{fzkt}[Extension=.otf,AutoFakeBold=2]{FandolKai-Regular}
 \newcommand{\fzkt}{\CJKfamily{fzkt}}
 \newcommand{\CurrentLectureTitle}{}
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\itshape\small\CurrentLectureTitle}
-\fancyhead[R]{\itshape\large by——竹云溪}
-\fancyfoot[R]{\itshape\large\thepage}
+\fancyhead[L]{\textcolor{my_light_green}{\itshape\small\CurrentLectureTitle}}
+\fancyhead[R]{\textcolor{cyan}{\itshape\large by——竹云溪}}
+\fancyfoot[R]{\textcolor{cyan}{\itshape\large\thepage}}
 \renewcommand{\headrulewidth}{1.5pt}
 
 \newcommand{\ltwo}{\vspace{2\baselineskip}}
@@ -27,9 +31,9 @@
   \vspace*{\fill}%
   \begin{center}
     {\fzkt\bfseries\Huge
-      #1\par
+      \textcolor{my_deep_purple}{#1}\par
       \vspace{0.75em}%
-      #2\par}%
+      \textcolor{my_deep_purple}{#2}\par}%
   \end{center}
   \vspace*{\fill}%
   \newpage
