@@ -1,15 +1,35 @@
-\documentclass[UTF8,a4paper,12pt,openany]{ctexbook}
+\documentclass[UTF8,a4paper,12pt]{ctexart}
 \usepackage{exercises}
-
-\title{张宇1000题\\考研数学 I 习题整理}
-\author{}
-\date{}
+\usepackage{thousand-handout}
+\usepackage{diagbox}
+\renewcommand{\contentsname}{目录（共1299题）}
 
 \begin{document}
-\maketitle
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+  {\thousandkai\bfseries\fontsize{34}{42}\selectfont 张宇1000题\par}
+  \vspace{1.2cm}
+  {\bfseries\fontsize{28}{34}\selectfont 2027\par}
+  \vspace{1.1cm}
+  {\thousandkai\bfseries\fontsize{24}{32}\selectfont 数学一·试题册\par}
+\end{center}
+\vspace*{\fill}
+\end{titlepage}
 \tableofcontents
-\mainmatter
-\input{高等数学/content}
-\input{线性代数/content}
-\input{概率论与数理统计/content}
+\clearpage
+
+\PartTitlePage{基础篇}{555}
+\input{高等数学/基础篇-content}
+\input{线性代数/基础篇-content}
+\input{概率论与数理统计/基础篇-content}
+
+\PartTitlePage{强化篇}{656}
+\input{高等数学/强化篇-content}
+\input{线性代数/强化篇-content}
+\input{概率论与数理统计/强化篇-content}
+
+\PartTitlePage{综合篇}{88}
+\input{综合篇/content}
 \end{document}

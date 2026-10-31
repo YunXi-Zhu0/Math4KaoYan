@@ -1,0 +1,68 @@
+\ChapterTitlePage{强化篇}{线性代数}{第1章}{行列式}{7}
+\begin{exercise}{1}
+计算 $n$ 阶行列式：
+\[
+D_n = \begin{vmatrix}
+a_1 + x_1 & a_2 & \cdots & a_n \\
+a_1 & a_2 + x_2 & \cdots & a_n \\
+\vdots & \vdots & & \vdots \\
+a_1 & a_2 & \cdots & a_n + x_n
+\end{vmatrix},
+\]
+其中 $x_i \neq 0$，$i=1, 2, \cdots, n$.
+\end{exercise}
+
+\begin{exercise}{2}
+$D_n = \begin{vmatrix}
+b & -1 & 0 & \cdots & 0 & 0 \\
+0 & b & -1 & \cdots & 0 & 0 \\
+\vdots & \vdots & \vdots & & \vdots & \vdots \\
+0 & 0 & 0 & \cdots & b & -1 \\
+a_n & a_{n-1} & a_{n-2} & \cdots & a_2 & b + a_1
+\end{vmatrix} = \underline{\hspace{2cm}}$.
+\FillExerciseSpace
+\end{exercise}
+
+\begin{exercise}{3}
+已知 3 阶矩阵 $\boldsymbol{A}, \boldsymbol{B}$ 相似，$\lambda_1=1, \lambda_2=2$ 为 $\boldsymbol{A}$ 的两个特征值，行列式 $|\boldsymbol{B}|=2$，则行列式
+\[
+\begin{vmatrix}
+(\boldsymbol{A}+\boldsymbol{E})^{-1} & \boldsymbol{O} \\
+\boldsymbol{O} & (2\boldsymbol{B})^*
+\end{vmatrix} = \underline{\hspace{2cm}}.
+\]
+\FillExerciseSpace
+\end{exercise}
+
+\begin{exercise}{4}
+设 $\boldsymbol{A}=[\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \boldsymbol{\alpha}_3]$，$\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \boldsymbol{\alpha}_3$ 为线性无关的 3 维列向量，$\boldsymbol{P}$ 为 3 阶矩阵，且 $\boldsymbol{P}\boldsymbol{A}=[-\boldsymbol{\alpha}_1, -2\boldsymbol{\alpha}_2, -3\boldsymbol{\alpha}_3]$，则 $|\boldsymbol{P}-\boldsymbol{E}|=(\quad)$.
+\begin{enumerate}
+  \item[A.] 6
+  \item[B.] $-6$
+  \item[C.] 24
+  \item[D.] $-24$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{5}
+设 $\boldsymbol{A}$ 是 $n$ 阶实对称矩阵，$r(\boldsymbol{A})=r$，且满足 $\boldsymbol{A}^2=\boldsymbol{A}$，$f(x)=x^2-2x-3$，则 $|f(\boldsymbol{A})-6\boldsymbol{E}| = \underline{\hspace{2cm}}$.
+\FillExerciseSpace
+\end{exercise}
+
+\begin{exercise}{6}
+设 $\boldsymbol{A}$ 为 3 阶矩阵，若 $|\boldsymbol{E}-\boldsymbol{A}|=|\boldsymbol{E}+\boldsymbol{A}|=|2\boldsymbol{E}-\boldsymbol{A}|=0$，则 $|3\boldsymbol{E}-\boldsymbol{A}|=(\quad)$.
+\begin{enumerate}
+  \item[A.] $-2$
+  \item[B.] $-8$
+  \item[C.] 8
+  \item[D.] 11
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{7}
+设 $\boldsymbol{A}$ 为 3 阶矩阵，$\lambda_1, \lambda_2, \lambda_3$ 是 $\boldsymbol{A}$ 的 3 个不同的特征值，其对应的特征向量为 $\boldsymbol{\xi}_1, \boldsymbol{\xi}_2, \boldsymbol{\xi}_3$，$\boldsymbol{\alpha}=\boldsymbol{\xi}_1+\boldsymbol{\xi}_2+\boldsymbol{\xi}_3$，$\boldsymbol{P}=[\boldsymbol{\alpha}, \boldsymbol{A}\boldsymbol{\alpha}, \boldsymbol{A}^2\boldsymbol{\alpha}]$
+\begin{enumerate}
+  \item[(1)] 证明 $\boldsymbol{P}$ 可逆；
+  \item[(2)] 若 $(\boldsymbol{A}^3-\boldsymbol{A})\boldsymbol{\alpha}=\boldsymbol{0}$，求 $|\boldsymbol{A}-3\boldsymbol{E}|$.
+\end{enumerate}
+\end{exercise}

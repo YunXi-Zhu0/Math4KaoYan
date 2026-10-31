@@ -1,0 +1,171 @@
+\ChapterTitlePage{强化篇}{线性代数}{第8章}{相似理论}{21}
+\begin{exercise}{1}
+设 $\boldsymbol{A}, \boldsymbol{B}, \boldsymbol{D}$ 均为2阶矩阵， $|\boldsymbol{A}| \neq |\boldsymbol{B}|, |\boldsymbol{A}|<0, |\boldsymbol{B}|<0, \boldsymbol{C}=\begin{bmatrix} \boldsymbol{A} & \boldsymbol{D} \\ \boldsymbol{O} & \boldsymbol{B} \end{bmatrix}$，则 “$\text{tr}(\boldsymbol{A}) = \text{tr}(\boldsymbol{B})$” 是 “$\boldsymbol{C}$ 可以相似对角化” 的( \quad ).
+\begin{enumerate}
+  \item[A.] 充分非必要条件
+  \item[B.] 必要非充分条件
+  \item[C.] 充分必要条件
+  \item[D.] 既非充分又非必要条件
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{2}
+以下两个矩阵，可用同一可逆矩阵 $\boldsymbol{P}$ 相似对角化的是( \quad ).
+\begin{enumerate}
+  \item[A.] $\begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}, \begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}$
+  \item[B.] $\begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}, \begin{bmatrix} -1 & 1 \\ 1 & 1 \end{bmatrix}$
+  \item[C.] $\begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}, \begin{bmatrix} -1 & 1 \\ 1 & 0 \end{bmatrix}$
+  \item[D.] $\begin{bmatrix} 0 & 1 \\ 1 & -1 \end{bmatrix}, \begin{bmatrix} -1 & 1 \\ 1 & 0 \end{bmatrix}$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{3}
+(1) 下列矩阵中与矩阵 $\boldsymbol{M}=\begin{bmatrix} 1 & 2 & 3 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{bmatrix}$ 相似的是( \quad ).
+\begin{enumerate}
+  \item[A.] $\boldsymbol{A}=\begin{bmatrix} 0 & 0 & 0 \\ 1 & 2 & 3 \\ 0 & 0 & 0 \end{bmatrix}$
+  \item[B.] $\boldsymbol{B}=\begin{bmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 1 & 2 & 3 \end{bmatrix}$
+  \item[C.] $\boldsymbol{C}=\begin{bmatrix} 1 & 0 & 0 \\ 2 & 0 & 0 \\ 3 & 0 & 0 \end{bmatrix}$
+  \item[D.] $\boldsymbol{D}=\begin{bmatrix} 1 & 2 & 0 \\ 0 & 0 & 3 \\ 0 & 0 & 0 \end{bmatrix}$
+\end{enumerate}
+(2) 下列矩阵中，与 $\begin{bmatrix} 1 & 0 & 0 \\ 0 & 2 & 1 \\ 0 & 0 & 2 \end{bmatrix}$ 不相似的是( \quad ).
+\begin{enumerate}
+  \item[A.] $\begin{bmatrix} 2 & 0 & -1 \\ 0 & 1 & 0 \\ 0 & 0 & 2 \end{bmatrix}$
+  \item[B.] $\begin{bmatrix} 2 & 0 & 0 \\ -1 & 2 & 1 \\ 0 & 0 & 1 \end{bmatrix}$
+  \item[C.] $\begin{bmatrix} 2 & 1 & 0 \\ 0 & 1 & 1 \\ 0 & 0 & 2 \end{bmatrix}$
+  \item[D.] $\begin{bmatrix} 2 & -1 & 0 \\ 1 & 2 & 0 \\ 0 & 0 & 1 \end{bmatrix}$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{4}
+设 $\boldsymbol{A}=\begin{bmatrix} a & 2 & 0 \\ 0 & 4 & 0 \\ 0 & 1 & 1 \end{bmatrix}$ 与 $\boldsymbol{B}=\begin{bmatrix} 2 & b & c \\ c & 2 & b \\ b & c & 2 \end{bmatrix}$ 相似，则实向量 $[a, b, c]=$ \underline{\hspace{3cm}}.
+\FillExerciseSpace
+\end{exercise}
+
+\begin{exercise}{5}
+设3阶矩阵 $\boldsymbol{P}=[\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \boldsymbol{\alpha}_3]$，其中 $\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2$ 分别是3阶矩阵 $\boldsymbol{A}$ 对应于特征值 $-1$ 与 $1$ 的特征向量，且 $(\boldsymbol{A}-\boldsymbol{E})\boldsymbol{\alpha}_3 - \boldsymbol{\alpha}_2 = \boldsymbol{0}$.
+\begin{enumerate}
+  \item[(1)] 证明 $\boldsymbol{P}$ 可逆；
+  \item[(2)] 计算 $\boldsymbol{P}^{-1} \boldsymbol{A}^* \boldsymbol{P}$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{6}
+设 $\boldsymbol{A}, \boldsymbol{P}$ 均为3阶矩阵， $\boldsymbol{P}=[\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \boldsymbol{\alpha}_3]$，其中 $\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \boldsymbol{\alpha}_3$ 为3维列向量组且线性无关，若 $\boldsymbol{A}[\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2, \boldsymbol{\alpha}_3] = [3\boldsymbol{\alpha}_3, 2\boldsymbol{\alpha}_2, \boldsymbol{\alpha}_1]$.
+\begin{enumerate}
+  \item[(1)] 证明 $\boldsymbol{A}$ 可相似于对角矩阵 $\boldsymbol{\Lambda}$；
+  \item[(2)] 若 $\boldsymbol{P}=\begin{bmatrix} 1 & -1 & -1 \\ 0 & 1 & 0 \\ 0 & 3 & 1 \end{bmatrix}$，求可逆矩阵 $\boldsymbol{C}$，使得 $\boldsymbol{C}^{-1} \boldsymbol{A} \boldsymbol{C} = \boldsymbol{\Lambda}$，并写出 $\boldsymbol{\Lambda}$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{7}
+设 $\boldsymbol{A}=\begin{bmatrix} 1 & -2 & 1 \\ -2 & 1 & 1 \\ 1 & 1 & -2 \end{bmatrix}$，矩阵 $\boldsymbol{B}$ 满足 $\boldsymbol{A}\boldsymbol{B} = \boldsymbol{A} - \boldsymbol{B}$，求可逆矩阵 $\boldsymbol{P}$，使 $\boldsymbol{P}^{-1}(\boldsymbol{A}\boldsymbol{B})\boldsymbol{P}$ 为对角矩阵，并写出该对角矩阵.
+\end{exercise}
+
+\begin{exercise}{8}
+设 $\boldsymbol{A}=\begin{bmatrix} 2 & 1 & 0 \\ 1 & 2 & 0 \\ a & 1 & b \end{bmatrix}$ 恰有2个不同的特征值且可相似对角化， $a>0, (\boldsymbol{A}+\boldsymbol{E})(\boldsymbol{E}-\boldsymbol{B})=\boldsymbol{E}$. 求：
+\begin{enumerate}
+  \item[(1)] $a, b$ 的值；
+  \item[(2)] 可以使 $\boldsymbol{A}, \boldsymbol{B}$ 同时相似对角化的可逆矩阵 $\boldsymbol{P}$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{9}
+若矩阵 $\boldsymbol{A}$ 的伴随矩阵 $\boldsymbol{A}^*=\begin{bmatrix} 3 & 2 & -2 \\ 0 & -1 & 0 \\ a & 2 & -3 \end{bmatrix}$ 相似于矩阵 $\boldsymbol{B}=\begin{bmatrix} -1 & 0 & 0 \\ -2 & 1 & 0 \\ 0 & 0 & -1 \end{bmatrix}$，其中 $|\boldsymbol{A}|>0$.
+\begin{enumerate}
+  \item[(1)] 求 $a$ 的值；
+  \item[(2)] 求 $\boldsymbol{A}^{99}$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{10}
+设矩阵 $\boldsymbol{A}=\begin{bmatrix} -1 & 0 & 1 \\ 1 & 2 & 0 \\ a & 0 & 3 \end{bmatrix}$ 与 $\boldsymbol{B}=\begin{bmatrix} 1 & b & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 2 \end{bmatrix}$ 相似，且 $\boldsymbol{A}\boldsymbol{x} = \boldsymbol{x} + [b, -b, 2b]^{\text{T}}$ 的一个解为 $[0, -1, 1]^{\text{T}}$.
+\begin{enumerate}
+  \item[(1)] 求 $a, b$ 的值；
+  \item[(2)] 求 $\boldsymbol{A}^{100}$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{11}
+设 $\boldsymbol{A}, \boldsymbol{B}$ 是可逆矩阵，且 $\boldsymbol{A}$ 与 $\boldsymbol{B}$ 相似，则下列结论错误的是( \quad ).
+\begin{enumerate}
+  \item[A.] $\boldsymbol{A}^{\text{T}}$ 与 $\boldsymbol{B}^{\text{T}}$ 相似
+  \item[B.] $\boldsymbol{A}^2 + \boldsymbol{A}^{-1}$ 与 $\boldsymbol{B}^2 + \boldsymbol{B}^{-1}$ 相似
+  \item[C.] $\boldsymbol{A} + \boldsymbol{A}^{\text{T}}$ 与 $\boldsymbol{B} + \boldsymbol{B}^{\text{T}}$ 相似
+  \item[D.] $\boldsymbol{A}^* - \boldsymbol{A}^{-1}$ 与 $\boldsymbol{B}^* - \boldsymbol{B}^{-1}$ 相似
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{12}
+设3阶矩阵 $\boldsymbol{A}=\begin{bmatrix} 2 & 1 & 0 \\ 1 & 2 & 0 \\ 0 & 1 & t \end{bmatrix}, \boldsymbol{B}=\begin{bmatrix} 1 & 2 & -1 \\ 2 & 1 & 2 \\ 3 & 3 & 1 \end{bmatrix}, \boldsymbol{C}=\begin{bmatrix} 2 & 3 & -1 \\ 0 & 2 & 0 \\ -1 & 3 & 2 \end{bmatrix}$.
+\begin{enumerate}
+  \item[(1)] $t$ 为何值时，矩阵 $\boldsymbol{A}, \boldsymbol{B}$ 等价？说明理由.
+  \item[(2)] $t$ 为何值时，矩阵 $\boldsymbol{A}, \boldsymbol{C}$ 相似？说明理由.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{13}
+设4阶实对称矩阵 $\boldsymbol{A}$ 满足 $\boldsymbol{A}^4=\boldsymbol{O}$，则 $r(\boldsymbol{A})=($ \quad $)$.
+\begin{enumerate}
+  \item[A.] 0
+  \item[B.] 0或1
+  \item[C.] 1或2
+  \item[D.] 2或3
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{14}
+设 $\boldsymbol{A}$ 是3阶实矩阵，则 “$\boldsymbol{A}$ 是实对称矩阵” 是 “$\boldsymbol{A}$ 有3个相互正交的特征向量” 的( \quad ).
+\begin{enumerate}
+  \item[A.] 充分非必要条件
+  \item[B.] 必要非充分条件
+  \item[C.] 充分必要条件
+  \item[D.] 既非充分又非必要条件
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{15}
+设2阶实对称矩阵 $\boldsymbol{A}$ 的特征值为 $\lambda_1, \lambda_2$，且 $\lambda_1 \neq \lambda_2$， $\boldsymbol{\alpha}_1, \boldsymbol{\alpha}_2$ 分别是 $\boldsymbol{A}$ 的对应于 $\lambda_1, \lambda_2$ 的单位特征向量，则与矩阵 $\boldsymbol{A} + \boldsymbol{\alpha}_1 \boldsymbol{\alpha}_1^{\text{T}}$ 相似的对角矩阵为( \quad ).
+\begin{enumerate}
+  \item[A.] $\begin{bmatrix} \lambda_1 & 0 \\ 0 & \lambda_2 \end{bmatrix}$
+  \item[B.] $\begin{bmatrix} \lambda_1+1 & 0 \\ 0 & \lambda_2+1 \end{bmatrix}$
+  \item[C.] $\begin{bmatrix} \lambda_1 & 0 \\ 0 & \lambda_2+1 \end{bmatrix}$
+  \item[D.] $\begin{bmatrix} \lambda_1+1 & 0 \\ 0 & \lambda_2 \end{bmatrix}$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{16}
+设向量组 $\boldsymbol{\alpha}, \boldsymbol{A}\boldsymbol{\alpha}, \boldsymbol{A}^2\boldsymbol{\alpha}$ 线性无关，其中 $\boldsymbol{A}$ 为3阶矩阵， $\boldsymbol{\alpha}$ 为3维非零列向量，且 $\boldsymbol{A}^3\boldsymbol{\alpha} = 3\boldsymbol{A}\boldsymbol{\alpha} - 2\boldsymbol{A}^2\boldsymbol{\alpha}$，则 $\boldsymbol{A}$ 的特征值为 \underline{\hspace{3cm}}.
+\FillExerciseSpace
+\end{exercise}
+
+\begin{exercise}{17}
+设 $\boldsymbol{A}, \boldsymbol{B}, \boldsymbol{C}$ 是 $n$ 阶方阵，满足 $(\boldsymbol{A}+\boldsymbol{E})\boldsymbol{C}=\boldsymbol{O}, \boldsymbol{B}(\boldsymbol{A}^{\text{T}}-2\boldsymbol{E})=\boldsymbol{O}, r(\boldsymbol{C})+r(\boldsymbol{B})=n$. 证明 $\boldsymbol{A}$ 相似于对角矩阵 $\boldsymbol{\Lambda}$，并求 $\boldsymbol{\Lambda}$.
+\end{exercise}
+
+\begin{exercise}{18}
+设 $\boldsymbol{A}=\begin{bmatrix} -4 & 2 & 10 \\ -4 & 3 & a \\ -3 & 1 & 7 \end{bmatrix}$，且 $\boldsymbol{A}$ 的所有特征向量中只有一个线性无关的特征向量， $\boldsymbol{B}=\begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 1 \\ 0 & 0 & 2 \end{bmatrix}$.
+\begin{enumerate}
+  \item[(1)] 求 $a$ 的值.
+  \item[(2)] 是否存在可逆矩阵 $\boldsymbol{P}$，使 $\boldsymbol{P}^{-1}\boldsymbol{A}\boldsymbol{P}=\boldsymbol{B}$？若存在，求出矩阵 $\boldsymbol{P}$；若不存在，说明理由.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{19}
+设 $\boldsymbol{A}$ 为3阶实对称矩阵，已知 $\boldsymbol{A}$ 的各行元素之和及主对角线元素之和均为2，且 $\boldsymbol{\alpha}=[2, 1, 0]^{\text{T}}$ 与 $\boldsymbol{\beta}=[0, 1, 2]^{\text{T}}$ 是线性方程组 $(\boldsymbol{A}-\boldsymbol{E})\boldsymbol{x}=[1, 1, 1]^{\text{T}}$ 的两个解，求矩阵 $\boldsymbol{A}$.
+\end{exercise}
+
+\begin{exercise}{20}
+在某一核反应堆中有 $\alpha$ 与 $\beta$ 两种粒子，若每秒钟1个 $\alpha$ 粒子分裂成3个 $\beta$ 粒子，且1个 $\beta$ 粒子分裂成2个 $\beta$ 粒子与1个 $\alpha$ 粒子. 设在 $t=0$ 时刻，该反应堆中只有1个 $\alpha$ 粒子，记 $a_n, b_n$ 分别表示 $t=n$ 秒时 $\alpha$ 粒子、 $\beta$ 粒子的个数.
+\begin{enumerate}
+  \item[(1)] 证明 $\begin{bmatrix} a_n \\ a_{n-1} \end{bmatrix} = \begin{bmatrix} 2 & 3 \\ 1 & 0 \end{bmatrix}^{n-1} \begin{bmatrix} 0 \\ 1 \end{bmatrix}$；
+  \item[(2)] 求 $t=n$ 秒时反应堆中的粒子总数 $a_n + b_n$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{21}
+已知矩阵 $\boldsymbol{A}=\begin{bmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & 1 & 1 \\ 2 & 1 & 0 & -1 \\ -1 & 0 & 1 & 2 \end{bmatrix}, \boldsymbol{B}=\begin{bmatrix} 1 & 1 \\ 1 & 1 \\ 0 & 1 \\ 1 & 0 \end{bmatrix}, \boldsymbol{A}=\boldsymbol{B}\boldsymbol{C}$.
+\begin{enumerate}
+  \item[(1)] 求矩阵 $\boldsymbol{C}$；
+  \item[(2)] 计算 $\boldsymbol{A}^{10}$.
+\end{enumerate}
+\end{exercise}

@@ -1,0 +1,82 @@
+\ChapterTitlePage{强化篇}{线性代数}{第4章}{矩阵的秩}{8}
+\ExerciseGroup{一、选择题}
+
+\begin{exercise}{1}
+设 \(A\) 是3阶非零矩阵，满足 \(A^2=A\)，且 \(A \neq E\)，则必有(    ).
+\begin{enumerate}
+  \item[A.] \(r(A)=1\)
+  \item[B.] \(r(A-E)=2\)
+  \item[C.] \([r(A)-1][r(A-E)-2]=0\)
+  \item[D.] \([r(A)-1][r(A-E)-1]=0\)
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{2}
+若 \(A\)，\(A^*\)，\(B\) 都是 \(n(n>2)\) 阶非零矩阵，且 \(A^*\) 是 \(A\) 的伴随矩阵，\(AB=O\)，则 \(r(B)=(\quad)\).
+\begin{enumerate}
+  \item[A.] 1
+  \item[B.] \(n-1\)
+  \item[C.] \(n\)
+  \item[D.] \(n-1\) 或 \(n\)
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{3}
+设矩阵 \(A=\begin{bmatrix} 1 & -1 & 1 \\ -2 & 2 & 1 \\ 1 & -1 & k \end{bmatrix}\)，\(r((3E-A)^2)<r(3E-A)\)，其中 \(E\) 是3阶单位矩阵，则常数 \(k=(\quad)\).
+\begin{enumerate}
+  \item[A.] 3
+  \item[B.] 4
+  \item[C.] 5
+  \item[D.] 6
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{4}
+设 \(A\)，\(B\) 为 \(n\) 阶实矩阵，则下列结论不成立的是(    ).
+\begin{enumerate}
+  \item[A.] \(r\left(\begin{bmatrix} A & AB \end{bmatrix}\right)=r(A)\)
+  \item[B.] \(r\left(\begin{bmatrix} AB^{\mathrm{T}} & AB^{\mathrm{T}}B \end{bmatrix}\right)=r(AB^{\mathrm{T}})\)
+  \item[C.] \(r\left(\begin{bmatrix} BA \\ B^{\mathrm{T}}BA \end{bmatrix}\right)=r(AB^{\mathrm{T}})\)
+  \item[D.] \(r\left(\begin{bmatrix} A^{\mathrm{T}}A \\ B^{\mathrm{T}}A \end{bmatrix}\right)=r(A)\)
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{5}
+已知 \(A\) 为 \(n\) 阶矩阵，\(E\) 为 \(n\) 阶单位矩阵，记矩阵 \(\begin{bmatrix} O & A \\ A^{\mathrm{T}} & E \end{bmatrix}\)，\(\begin{bmatrix} O & A^{\mathrm{T}}A \\ A^{\mathrm{T}} & E \end{bmatrix}\)，\(\begin{bmatrix} A^{\mathrm{T}} & E \\ A^{\mathrm{T}}AA^{\mathrm{T}} & A^{\mathrm{T}}A \end{bmatrix}\) 的秩分别为 \(r_1\)，\(r_2\)，\(r_3\)，则(    ).
+\begin{enumerate}
+  \item[A.] \(r_1=r_2 \geqslant r_3\)
+  \item[B.] \(r_1=r_2 \leqslant r_3\)
+  \item[C.] \(r_1=r_3 \geqslant r_2\)
+  \item[D.] \(r_1=r_3 \leqslant r_2\)
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{6}
+已知 \(n\) 阶矩阵 \(A\)，\(B\)，\(C\) 满足 \(ABC=O\)，\(E\) 为 \(n\) 阶单位矩阵，记矩阵 \(\begin{bmatrix} O & A \\ BC & E \end{bmatrix}\)，\(\begin{bmatrix} AB & C \\ O & E \end{bmatrix}\)，\(\begin{bmatrix} E & AB \\ AB & O \end{bmatrix}\) 的秩分别为 \(r_1\)，\(r_2\)，\(r_3\)，则(    ).
+\begin{enumerate}
+  \item[A.] \(r_1 \leqslant r_2 \leqslant r_3\)
+  \item[B.] \(r_1 \leqslant r_3 \leqslant r_2\)
+  \item[C.] \(r_3 \leqslant r_1 \leqslant r_2\)
+  \item[D.] \(r_2 \leqslant r_1 \leqslant r_3\)
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{7}
+设 \(A\)，\(B\)，\(C\) 均为 \(n\) 阶矩阵，\(r(AB) \leqslant r(BA)\)，记 \(\begin{bmatrix} O & AB \\ B & BC \end{bmatrix}\)，\(\begin{bmatrix} B & BC \\ AB & O \end{bmatrix}\)，\(\begin{bmatrix} BA & BAC \\ O & B \end{bmatrix}\) 的秩分别为 \(r_1\)，\(r_2\)，\(r_3\)，则(    ).
+\begin{enumerate}
+  \item[A.] \(r_2 \leqslant r_3 \leqslant r_1\)
+  \item[B.] \(r_2 \leqslant r_1 \leqslant r_3\)
+  \item[C.] \(r_1 \leqslant r_2 \leqslant r_3\)
+  \item[D.] \(r_3 \leqslant r_2 \leqslant r_1\)
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{8}
+设 \(A\) 为 \(n\) 阶矩阵，\(r(A)=r\)，\(E_r\) 为 \(r\) 阶单位矩阵，则“\(A^2=A\)”是“存在列满秩矩阵 \(C_{n \times r}\)，使得 \(A=CB, BC=E_r\)”的(    ).
+\begin{enumerate}
+  \item[A.] 充分非必要条件
+  \item[B.] 必要非充分条件
+  \item[C.] 充分必要条件
+  \item[D.] 既非充分又非必要条件
+\end{enumerate}
+\end{exercise}

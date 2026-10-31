@@ -1,0 +1,136 @@
+\ChapterTitlePage{强化篇}{线性代数}{第5章}{线性方程组}{15}
+\begin{exercise}{1}
+设4阶矩阵$A=[a_{ij}]$不可逆，且元素$a_{12}$的代数余子式$A_{12} \neq 0$，若矩阵$A$的列向量组为$\alpha_1, \alpha_2, \alpha_3, \alpha_4$，$k_1, k_2, k_3$为任意常数，则方程组$A^*x=0$的通解为(    ).
+\begin{enumerate}
+  \item[A.] $k_1\alpha_1+k_2\alpha_2+k_3\alpha_3$
+  \item[B.] $k_1\alpha_1+k_2\alpha_2+k_3\alpha_4$
+  \item[C.] $k_1\alpha_1+k_2\alpha_3+k_3\alpha_4$
+  \item[D.] $k_1\alpha_2+k_2\alpha_3+k_3\alpha_4$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{2}
+设$A$是4阶矩阵，$A$的伴随矩阵$A^* = \begin{bmatrix} 1 & 0 & 1 & 0 \\ 0 & 2 & 0 & 2 \\ 0 & 0 & 1 & 1 \\ 0 & 0 & 0 & 4 \end{bmatrix}, b=[1,1,1,1]^{\mathrm{T}}$，则方程组$Ax=b$的解为\underline{\quad\quad\quad}.
+\FillExerciseSpace
+\end{exercise}
+
+\begin{exercise}{3}
+设方程组$\begin{cases} x_1+ax_2-2x_3=0, \\ x_1+2x_2+x_3=1, \\ 2x_1+3x_2+(a+2)x_3=3 \end{cases}$的系数矩阵为$A$，自由项为$b$，若$Ax=b$无解，$A^{\mathrm{T}}Ax=A^{\mathrm{T}}b$有解，则$a=$(    ).
+\begin{enumerate}
+  \item[A.] $-1$
+  \item[B.] $1$
+  \item[C.] $-3$
+  \item[D.] $3$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{4}
+设$A$是秩为2的3阶实对称矩阵，$\alpha, \beta$是3维非零列向量，$B=\begin{bmatrix} A & \beta \\ \alpha^{\mathrm{T}} & 1 \end{bmatrix}$，则$r(B)=2$是方程组$\begin{cases} Ax=\beta, \\ \alpha^{\mathrm{T}}x=1 \end{cases}$有解的(    ).
+\begin{enumerate}
+  \item[A.] 充分非必要条件
+  \item[B.] 必要非充分条件
+  \item[C.] 充分必要条件
+  \item[D.] 既非充分又非必要条件
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{5}
+设四元齐次线性方程组(Ⅰ)$\begin{cases} 2x_1+3x_2-x_3=0, \\ x_1+2x_2+x_3-x_4=0, \end{cases}$且四元齐次线性方程组(Ⅱ)的一个基础解系为$\xi_1=[2,-1,k+2,1]^{\mathrm{T}}, \xi_2=[-1,2,4,k+8]^{\mathrm{T}}$，若方程组(Ⅰ)与()没有非零公共解，则$k$的取值范围为\underline{\quad\quad\quad}.
+\FillExerciseSpace
+\end{exercise}
+
+\begin{exercise}{6}
+已知$A, B$均是$2 \times 4$矩阵，$Ax=0$的基础解系是$\alpha_1=[1,1,2,1]^{\mathrm{T}}, \alpha_2=[0,-3,1,0]^{\mathrm{T}}$，$Bx=0$的基础解系是$\beta_1=[1,3,0,2]^{\mathrm{T}}, \beta_2=[1,2,-1,a]^{\mathrm{T}}$.
+\begin{enumerate}
+  \item[(1)] 求矩阵$A$;
+  \item[(2)] 如果$Ax=0$和$Bx=0$有非零公共解，求$a$的值及所有非零公共解.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{7}
+设3阶矩阵$A, B$满足$r(BA)<r(AB)$，对于以下结论
+①$ABx=0$与$BAx=0$有非零公共解；
+②$ABAx=0$与$BABx=0$有非零公共解.
+正确的说法是(    ).
+\begin{enumerate}
+  \item[A.] ①正确，②正确
+  \item[B.] ①正确，②错误
+  \item[C.] ①错误，②正确
+  \item[D.] ①错误，②错误
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{8}
+设$A$为$n$阶实矩阵，则(    ).
+\begin{enumerate}
+  \item[A.] $\begin{bmatrix} A & O \\ E & A^{\mathrm{T}}A \end{bmatrix}x=0$只有零解
+  \item[B.] $\begin{bmatrix} O & A \\ A^{\mathrm{T}}A & AA^{\mathrm{T}}A \end{bmatrix}x=0$只有零解
+  \item[C.] $\begin{bmatrix} A & A^{\mathrm{T}}A \\ O & A^{\mathrm{T}}A \end{bmatrix}x=0$与$\begin{bmatrix} A^{\mathrm{T}}A & A \\ O & A \end{bmatrix}x=0$同解
+  \item[D.] $\begin{bmatrix} AA^{\mathrm{T}}A & A^{\mathrm{T}}A \\ O & A \end{bmatrix}x=0$与$\begin{bmatrix} A^{\mathrm{T}}A^2 & A \\ O & A^{\mathrm{T}}A \end{bmatrix}x=0$同解
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{9}
+设$A, B$为$n$阶矩阵，且$A$满足$A^2-A=3E$，则与$\begin{bmatrix} A \\ B \end{bmatrix}x=0$不一定同解的是(    ).
+\begin{enumerate}
+  \item[A.] $\begin{bmatrix} A-B \\ A+AB \end{bmatrix}x=0$
+  \item[B.] $\begin{bmatrix} A+B \\ A+AB-B \end{bmatrix}x=0$
+  \item[C.] $\begin{bmatrix} A-B \\ 2A+B \end{bmatrix}x=0$
+  \item[D.] $\begin{bmatrix} A+B \\ BA+B^2 \end{bmatrix}x=0$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{10}
+设$\alpha_1=[1,-2,1,0,0]^{\mathrm{T}}, \alpha_2=[1,-2,0,1,0]^{\mathrm{T}}, \alpha_3=[0,0,1,-1,0]^{\mathrm{T}}, \alpha_4=[1,-2,3,-2,0]^{\mathrm{T}}$是线性方程组
+\[
+\begin{cases}
+x_1+x_2+x_3+x_4+x_5=0, \\
+3x_1+2x_2+x_3+x_4-3x_5=0, \\
+x_2+2x_3+2x_4+6x_5=0, \\
+5x_1+4x_2+3x_3+3x_4-x_5=0
+\end{cases} \quad (*)
+\]
+的解向量，则$\alpha_1, \alpha_2, \alpha_3, \alpha_4$能否构成方程组(*)的基础解系？若能，说明理由；若不能，请增或减向量，使之成为基础解系.
+\end{exercise}
+
+\begin{exercise}{11}
+已知$a$是常数，且矩阵$A=\begin{bmatrix} 1 & 2 & a \\ 1 & 3 & 0 \\ 2 & 7 & -a \end{bmatrix}$可经初等列变换化为矩阵$B=\begin{bmatrix} 1 & a & 2 \\ 0 & 1 & 1 \\ -1 & 1 & 1 \end{bmatrix}$.
+\begin{enumerate}
+  \item[(1)] 求$a$;
+  \item[(2)] 求满足$AP=B$的可逆矩阵$P$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{12}
+设$A=\begin{bmatrix} 1 & -2 & 3 \\ 0 & 1 & -1 \\ 1 & 2 & 0 \end{bmatrix}, \beta=\begin{bmatrix} -4 \\ 1 \\ -3 \end{bmatrix}, B=\begin{bmatrix} -2 & 1 & 3 \\ 1 & 0 & -1 \\ 2 & 1 & 0 \end{bmatrix}, [A, \beta]=BC$.
+\begin{enumerate}
+  \item[(1)] 求$Ax=\beta$的解，并求出$C$;
+  \item[(2)] 求满足$[A, \beta]Y=E$的所有$Y$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{13}
+设$A_{3 \times 3}=[\alpha_1, \alpha_2, \alpha_3]$，方程组$Ax=\beta$有通解$k\xi+\eta=k[1,2,-3]^{\mathrm{T}}+[2,-1,1]^{\mathrm{T}}$，其中$k$是任意常数，又设$B=[\alpha_1+\alpha_2+\alpha_3+\beta, \alpha_1, \alpha_2, \alpha_3]$，求方程组$By=\beta$的通解.
+\end{exercise}
+
+\begin{exercise}{14}
+如图所示有三张平面，其中有两张平面平行，第三张平面与它们相交，其方程$a_{i1}x+a_{i2}y+a_{i3}z=d_i (i=1,2,3)$组成的方程组的系数矩阵与增广矩阵分别为$A$和$\bar{A}$，则(    ).
+\SourceFigure{147}{14}{820}{460}{980}{620}
+\begin{enumerate}
+  \item[A.] $r(A)=2, r(\bar{A})=3$
+  \item[B.] $r(A)=2, r(\bar{A})=2$
+  \item[C.] $r(A)=1, r(\bar{A})=2$
+  \item[D.] $r(A)=1, r(\bar{A})=1$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{15}
+设$\alpha_i=[a_i, b_i, c_i]^{\mathrm{T}} (i=1,2,3)$均为非零列向量，且直线$\frac{x-a_1}{a_2}=\frac{y-b_1}{b_2}=\frac{z-c_1}{c_2}$过点$(a_3, b_3, c_3)$，则可能是三个平面$\pi_i: \alpha_i^{\mathrm{T}}\begin{bmatrix} x \\ y \\ z \end{bmatrix}=1 (i=1,2,3)$的位置关系的所有序号是(    ).
+\SourceFigureWide{147}{15}{100}{680}{280}{820}
+\begin{enumerate}
+  \item[A.] ①③
+  \item[B.] ②③
+  \item[C.] ②④
+  \item[D.] ①③④
+\end{enumerate}
+\end{exercise}

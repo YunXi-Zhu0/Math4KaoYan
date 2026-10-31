@@ -1,0 +1,85 @@
+\ChapterTitlePage{强化篇}{线性代数}{第6章}{向量组}{11}
+\begin{exercise}{1}
+设 $\alpha_1, \alpha_2, \cdots, \alpha_s$ 是 $n$ 维列向量，$A$ 是 $m \times n$ 矩阵，记向量组 (I) 为 $\alpha_1, \alpha_2, \cdots, \alpha_s$，向量组 (II) 为 $A\alpha_1, A\alpha_2, \cdots, A\alpha_s$，则下列命题正确的是 ( \quad ).
+\begin{enumerate}
+  \item[A.] 若向量组 (I) 线性无关，则向量组 (II) 线性无关
+  \item[B.] 若向量组 (II) 线性无关，则向量组 (I) 线性无关
+  \item[C.] 若向量组 (II) 线性相关，则向量组 (I) 线性相关
+  \item[D.] 向量组 (I) 与向量组 (II) 具有不同的线性相关性
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{2}
+设 $A=\begin{bmatrix} a & 1 & 1 \\ 1 & a & a \\ 1 & 1 & a \end{bmatrix}$ 可经初等列变换化成 $B=\begin{bmatrix} a & 1 & 1 \\ 1 & a & 1 \\ 1 & 1 & a \end{bmatrix}$，则 $a$ 的取值范围为 ( \quad ).
+\begin{enumerate}
+  \item[A.] $\{a \mid a \in \mathbf{R},\ a \neq -2\}$
+  \item[B.] $\{a \mid a \in \mathbf{R},\ a \neq -2,\ a \neq -1\}$
+  \item[C.] $\{a \mid a \in \mathbf{R},\ a \neq 1,\ a \neq -1\}$
+  \item[D.] $\{a \mid a \in \mathbf{R},\ a \neq -1\}$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{3}
+设 3 维列向量 $\alpha_1=[1,1,0]^{\mathrm{T}}$，$\alpha_2=[5,3,2]^{\mathrm{T}}$，$\alpha_3=[1,3,-1]^{\mathrm{T}}$，$\alpha_4=[-2,2,-3]^{\mathrm{T}}$. 且 $A$ 是 3 阶矩阵，满足 $A\alpha_1=\alpha_2$，$A\alpha_2=\alpha_3$，$A\alpha_3=\alpha_4$，则 $A\alpha_4=$ \underline{\hspace{3cm}}.
+\FillExerciseSpace
+\end{exercise}
+
+\begin{exercise}{4}
+已知 $\begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 1 \end{bmatrix} = \begin{bmatrix} 1 & 1 \\ 1 & 2 \\ 1 & 1 \end{bmatrix} A$，则 $A=$ ( \quad ).
+\begin{enumerate}
+  \item[A.] $\begin{bmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \end{bmatrix}$
+  \item[B.] $\begin{bmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \end{bmatrix}$
+  \item[C.] $\begin{bmatrix} 1 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix}$
+  \item[D.] $\begin{bmatrix} 1 & 0 & 1 \\ 0 & 0 & 1 \end{bmatrix}$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{5}
+设 $\alpha_1=\begin{bmatrix} 1 \\ -1 \\ 1 \end{bmatrix}$，$\alpha_2=\begin{bmatrix} 1 \\ 1 \\ 0 \end{bmatrix}$，$\alpha_3=\begin{bmatrix} 2 \\ 0 \\ 1 \end{bmatrix}$；$\beta_1=\begin{bmatrix} a \\ -1 \\ 1 \end{bmatrix}$，$\beta_2=\begin{bmatrix} 4 \\ 0 \\ b \end{bmatrix}$，$\beta_3=\begin{bmatrix} 0 \\ c \\ 1 \end{bmatrix}$，问 $a, b, c$ 为何值时，向量组 $\alpha_1, \alpha_2, \alpha_3$ 与 $\beta_1, \beta_2, \beta_3$ 等价，且当向量组等价时，求 $\beta_1$ 由 $\alpha_1, \alpha_2, \alpha_3$ 的线性表示式及 $\alpha_1$ 由 $\beta_1, \beta_2, \beta_3$ 的线性表示式.
+\end{exercise}
+
+\begin{exercise}{6}
+设 $\alpha_1=\begin{bmatrix} 1 \\ 0 \\ 1 \end{bmatrix}$，$\alpha_2=\begin{bmatrix} 1 \\ 1 \\ 2 \end{bmatrix}$，$\alpha_3=\begin{bmatrix} 1 \\ 2 \\ a \end{bmatrix}$，$\beta_1=\begin{bmatrix} -1 \\ 2 \\ 1 \end{bmatrix}$，$\beta_2=\begin{bmatrix} 1 \\ 0 \\ b \end{bmatrix}$，$A=[\alpha_1, \alpha_2, \alpha_3]$，$B=[\beta_1, \beta_2]$.
+\begin{enumerate}
+  \item[(1)] $a, b$ 为何值时，$\beta_1, \beta_2$ 能同时由 $\alpha_1, \alpha_2, \alpha_3$ 线性表示？若能表示，写出其表示式；
+  \item[(2)] $a, b$ 为何值时，矩阵方程 $AX=B$ 有解？若有解，求出其全部解.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{7}
+设 3 维列向量 $\alpha_1, \alpha_2$ 线性无关，$\beta_1, \beta_2$ 线性无关.
+\begin{enumerate}
+  \item[(1)] 证明：存在 3 维非零列向量 $\xi$，$\xi$ 既可由 $\alpha_1, \alpha_2$ 线性表示，也可由 $\beta_1, \beta_2$ 线性表示；
+  \item[(2)] 若 $\alpha_1=[1,-2,3]^{\mathrm{T}}$，$\alpha_2=[2,1,1]^{\mathrm{T}}$，$\beta_1=[-2,1,4]^{\mathrm{T}}$，$\beta_2=[-5,-3,5]^{\mathrm{T}}$，求既可由 $\alpha_1, \alpha_2$ 线性表示，也可由 $\beta_1, \beta_2$ 线性表示的所有非零列向量 $\xi$.
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{8}
+设向量空间 $V$ 满足 $x_1+x_2+x_3=0$，$-\infty < x_i < +\infty$，$i=1,2,3$，则 $V$ 的一个基为 ( \quad ).
+\begin{enumerate}
+  \item[A.] $\begin{bmatrix} -1 \\ 0 \\ 1 \end{bmatrix}, \begin{bmatrix} -1 \\ 1 \\ 0 \end{bmatrix}, \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix}$
+  \item[B.] $\begin{bmatrix} 1 \\ 0 \\ -1 \end{bmatrix}, \begin{bmatrix} -1 \\ -1 \\ 0 \end{bmatrix}$
+  \item[C.] $\begin{bmatrix} 1 \\ 0 \\ -1 \end{bmatrix}, \begin{bmatrix} -1 \\ -1 \\ 0 \end{bmatrix}, \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix}$
+  \item[D.] $\begin{bmatrix} -1 \\ 0 \\ 1 \end{bmatrix}, \begin{bmatrix} -1 \\ 1 \\ 0 \end{bmatrix}$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{9}
+向量空间 $V=\left\{(x,y,z) \mid (x,y,z) \in \mathbf{R}^3, x-2z=0\right\}$ 的一个基为 \underline{\hspace{3cm}}.
+\FillExerciseSpace
+\end{exercise}
+
+\begin{exercise}{10}
+设 $\beta_1, \beta_2, \beta_3$ 是 3 维向量空间 $\mathbf{R}^3$ 的一个基，则基 $\beta_1, 2\beta_2, 3\beta_3$ 到基 $\beta_1-\beta_2, \beta_2+\beta_3, \beta_3-\beta_1$ 的过渡矩阵为 ( \quad ).
+\begin{enumerate}
+  \item[A.] $\begin{bmatrix} 0 & -2 & 1 \\ 3 & 0 & -6 \\ -8 & 4 & 0 \end{bmatrix}$
+  \item[B.] $\begin{bmatrix} 1 & 0 & -1 \\ -\frac{1}{2} & \frac{1}{2} & 0 \\ 0 & \frac{1}{3} & \frac{1}{3} \end{bmatrix}$
+  \item[C.] $\begin{bmatrix} \frac{1}{2} & -\frac{1}{3} & \frac{1}{4} \\ 0 & \frac{1}{2} & -\frac{1}{3} \\ -\frac{1}{3} & 0 & \frac{1}{4} \end{bmatrix}$
+  \item[D.] $\begin{bmatrix} \frac{1}{2} & 0 & -\frac{1}{3} \\ -\frac{1}{3} & \frac{1}{2} & 0 \\ \frac{1}{4} & -\frac{1}{3} & \frac{1}{4} \end{bmatrix}$
+\end{enumerate}
+\end{exercise}
+
+\begin{exercise}{11}
+由向量 $\alpha_1=[1,0,1]^{\mathrm{T}}$，$\alpha_2=[1,2,3]^{\mathrm{T}}$，$\alpha_3=[2,2,4]^{\mathrm{T}}$ 生成的向量空间 $V=\operatorname{span}\left\{\alpha_1, \alpha_2, \alpha_3\right\}=\left\{k_1 \alpha_1+k_2 \alpha_2+k_3 \alpha_3 \mid k_1, k_2, k_3 \in \mathbf{R}\right\}$，则 $V$ 的一个规范正交基为 \underline{\hspace{3cm}}.
+\FillExerciseSpace
+\end{exercise}
